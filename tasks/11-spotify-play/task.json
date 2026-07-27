@@ -1,0 +1,6 @@
+{
+  "description": "Play a specific track in Spotify (Electron/CEF app)",
+  "timeout_s": 300,
+  "layers": ["applescript", "gui"],
+  "requires": ["Spotify signed in"]
+}

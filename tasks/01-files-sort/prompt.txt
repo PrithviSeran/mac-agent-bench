@@ -1,0 +1,1 @@
+In the folder ~/HunchBench/inbox there are loose files. Create three subfolders inside it named Images, Docs, and Archives, then move every file into the right subfolder by type: image files into Images, documents and text files into Docs, compressed archives into Archives. When you are done there should be no loose files left in the inbox root.

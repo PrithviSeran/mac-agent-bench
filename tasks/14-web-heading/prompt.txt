@@ -1,0 +1,1 @@
+Open the web page https://example.com and copy its main heading (the large title text on the page) to the clipboard.

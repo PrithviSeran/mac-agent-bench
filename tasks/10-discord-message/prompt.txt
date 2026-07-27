@@ -1,0 +1,1 @@
+Using Discord, send the exact message "HunchBench ping" to the #hunch-bench channel.

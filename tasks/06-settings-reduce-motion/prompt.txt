@@ -1,0 +1,1 @@
+Turn on the macOS accessibility setting "Reduce Motion" so that it is enabled system-wide.

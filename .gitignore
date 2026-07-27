@@ -1,0 +1,6 @@
+results/
+blog/
+__pycache__/
+*.pyc
+.mcp-*.json
+.DS_Store

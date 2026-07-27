@@ -1,0 +1,17 @@
+{
+  "mcp": {
+    "mcpServers": {
+      "peekaboo": {
+        "command": "npx",
+        "args": [
+          "-y",
+          "@steipete/peekaboo",
+          "mcp"
+        ]
+      }
+    }
+  },
+  "allowedTools": [
+    "mcp__peekaboo"
+  ]
+}

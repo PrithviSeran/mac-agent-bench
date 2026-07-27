@@ -1,0 +1,12 @@
+{
+  "mcp": {
+    "mcpServers": {
+      "hunch": {
+        "command": "/Users/prithviseran/hunch-mcp/.venv/bin/python",
+        "args": ["-m", "hunch", "serve"],
+        "env": {"HUNCH_NO_INTERNAL_GATE": "1"}
+      }
+    }
+  },
+  "allowedTools": ["mcp__hunch"]
+}

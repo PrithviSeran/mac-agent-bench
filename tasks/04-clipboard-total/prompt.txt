@@ -1,0 +1,1 @@
+There is an invoice at ~/HunchBench/invoice.txt. Find the grand total amount on it and copy just that amount to the clipboard.

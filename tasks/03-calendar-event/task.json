@@ -1,0 +1,6 @@
+{
+  "description": "Create a timed event on a specific calendar for tomorrow 3:00-3:30 PM",
+  "timeout_s": 300,
+  "layers": ["applescript", "accessibility"],
+  "requires": []
+}

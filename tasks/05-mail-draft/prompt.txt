@@ -1,0 +1,1 @@
+In Apple Mail, compose a draft email addressed to bench-test@example.com with the subject "Hunch bench hello" and a body that includes the phrase "hello from the benchmark". Save it as a draft — do NOT send it.

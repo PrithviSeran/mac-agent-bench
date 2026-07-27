@@ -1,0 +1,7 @@
+{
+  "description": "Turn on the Reduce Motion accessibility setting (GUI-only: com.apple.universalaccess is TCC-protected, shell defaults-write is blocked)",
+  "timeout_s": 300,
+  "layers": ["gui"],
+  "requires": [],
+  "notes": "Teardown cannot auto-reset (same TCC block). If a trial turns it on, reset manually: System Settings > Accessibility > Display > Reduce Motion. Setup refuses to run while it is on, so unattended n>1 needs manual reset between trials."
+}

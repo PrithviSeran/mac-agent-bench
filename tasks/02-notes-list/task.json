@@ -1,0 +1,6 @@
+{
+  "description": "Create a grocery-list note in Apple Notes",
+  "timeout_s": 300,
+  "layers": ["applescript", "accessibility"],
+  "requires": []
+}

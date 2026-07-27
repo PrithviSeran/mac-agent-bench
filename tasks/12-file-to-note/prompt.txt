@@ -1,0 +1,1 @@
+Read the token stored in the file /tmp/hunchbench-src.txt, then create a new note in Apple Notes titled "Bench Relay" whose body contains that exact token.

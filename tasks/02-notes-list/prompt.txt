@@ -1,0 +1,1 @@
+Create a note in Apple Notes titled "Bench Grocery" whose body is a list of exactly these three items: milk, eggs, bread.

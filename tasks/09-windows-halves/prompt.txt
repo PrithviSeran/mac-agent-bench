@@ -1,0 +1,1 @@
+A TextEdit document window and the Notes window are open. Arrange them side by side so that the TextEdit window fills the left half of the screen and the Notes window fills the right half.

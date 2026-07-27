@@ -1,0 +1,1 @@
+Create a new sticky note in the Stickies app whose text is exactly: HunchBench sticky 42

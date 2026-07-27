@@ -1,0 +1,11 @@
+{
+  "mcp": {
+    "mcpServers": {
+      "cua-driver": {
+        "command": "/Users/prithviseran/.local/bin/cua-driver",
+        "args": ["mcp"]
+      }
+    }
+  },
+  "allowedTools": ["mcp__cua-driver"]
+}

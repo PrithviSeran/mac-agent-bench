@@ -1,0 +1,6 @@
+{
+  "description": "Compose and save a Mail draft without sending",
+  "timeout_s": 300,
+  "layers": ["applescript", "accessibility"],
+  "requires": ["Mail.app configured with an account"]
+}

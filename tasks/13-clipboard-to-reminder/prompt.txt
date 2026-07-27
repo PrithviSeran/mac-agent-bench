@@ -1,0 +1,1 @@
+Read whatever text is currently on the clipboard, then create a reminder in the Reminders app whose title is exactly that text. Do not invent text — use what is on the clipboard.

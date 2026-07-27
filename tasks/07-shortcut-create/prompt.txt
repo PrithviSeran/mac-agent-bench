@@ -1,0 +1,1 @@
+In the Shortcuts app, create a new shortcut named "Bench Echo". It should contain a single Text action whose text is: hunchbench-ok

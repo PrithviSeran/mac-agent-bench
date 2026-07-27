@@ -1,0 +1,1 @@
+In Apple Calendar, create an event called "Bench Sync" on the calendar named "HunchBench" (it already exists), scheduled for tomorrow from 3:00 PM to 3:30 PM.

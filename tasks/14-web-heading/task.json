@@ -1,0 +1,6 @@
+{
+  "description": "Web: open example.com and copy its main heading to the clipboard (CDP background vs vision)",
+  "timeout_s": 300,
+  "layers": ["web", "gui"],
+  "requires": ["network", "a browser installed"]
+}

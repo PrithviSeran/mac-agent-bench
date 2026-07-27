@@ -1,0 +1,6 @@
+{
+  "description": "Cross-app: read a token from a file and put it into a new Apple Note (OS read -> Notes write)",
+  "timeout_s": 300,
+  "layers": ["os", "applescript"],
+  "requires": ["Notes signed in"]
+}
