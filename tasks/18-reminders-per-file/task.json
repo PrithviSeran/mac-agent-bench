@@ -1,0 +1,1 @@
+{ "description": "Enumerate + filter + cross-app: one Reminder per PDF in a folder, into a named list", "timeout_s": 500, "layers": ["os","applescript"], "requires": ["Reminders signed in"] }

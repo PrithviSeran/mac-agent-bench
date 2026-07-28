@@ -72,9 +72,54 @@ Keeping the task simple isolates that modality difference cleanly; added complex
 noise into the focus and cursor signal.
 
 Harder tasks (multi-app workflows, stateful edits, error recovery, and cases where vision is genuinely
-the right tool) are a planned direction, and a good place to contribute. **New tasks and new tool
+the right tool) are added in Round 2 below; more are a good place to contribute. **New tasks and new tool
 adapters are welcome via pull request**, see "Add a task" and "Add your tool" in the README. An adapter
 is a few lines of JSON; a task is a prompt plus a deterministic checker.
+
+## Round 2: complex multi-step tasks (2026-07-28)
+
+The simple suite above isolates *disturbance*; this round adds 5 harder tasks (multi-step, cross-app,
+stateful, error-recovery) to check the same advantages hold when the work is real. Same method, n=3,
+hands-off, under `caffeinate`. Each cell: successes/trials, median wall-seconds, focus.cursor.
+
+| Task | Tier | hunch-main | peekaboo | cua-driver |
+|---|---|---|---|---|
+| move-conflict | FS / error-recovery | **3/3 . 31s . 0.0** | 2/3 . 274s . 7.6 | 3/3 . 134s . 2.0 |
+| inventory-note | cross-app | **3/3 . 25s . 0.0** | 3/3 . 176s . 6.0 | 3/3 . 80s . 14.0 |
+| grocery-edit | stateful edit | **3/3 . 16s . 0.0** | 3/3 . 130s . 2.4 | 3/3 . 97s . 0.0 |
+| reminders-per-file | enumerate + cross-app | **3/3 . 18s . 0.0** | 2/3 . 372s . 6.6 | 3/3 . 220s . 6.0 |
+| dedup-clipboard | transform | **3/3 . 23s . 1.0** | 3/3 . 56s . 1.0 | 3/3 . 135s . 0.0 |
+| **TOTAL** | | **15/15 . $1.52 . 1.0** | **13/15 . $14.60 . 22.16** | **15/15 . $17.70 . 22.0** |
+
+The same story as the simple suite, sharper. Hunch is perfect (15/15), about 10x cheaper than Peekaboo
+and 12x cheaper than cua-driver, roughly 5 to 10x faster, and essentially never touches the screen (1
+focus switch, 0 cursor moves, 0 timeouts across 15 trials). On raw success cua-driver is capable on
+these tasks too; the decisive, repeatable advantages are cost, speed, and not disturbing the machine
+while it works.
+
+Every Round 2 checker inspects real end state deterministically, never an LLM judge: the moved and
+renamed files on disk, the body of the created note, the reminders in the named list, the exact
+clipboard contents. Setup and teardown reset state between trials. Task definitions are in `tasks/15-*`
+through `tasks/19-*`.
+
+### Aside: focus-free reading of a hidden app (a demonstration, not a scorecard task)
+
+Separately, we ran a demonstration of the one thing Hunch is uniquely built for: reading a *backgrounded*
+app's UI without bringing it to the front. The task: read the server list from Discord's left sidebar (a
+Chromium/Electron app) while Discord stays in the background, and write it to a note.
+
+This is a **demonstration, not a neutral benchmark task**, and we say so plainly, because (1) the ground
+truth is the list Hunch itself reads from the accessibility tree (self-calibrated), and (2) it requires a
+signed-in Discord and Hunch installed just to set up. So treat the numbers as illustrative of *modality*,
+not a fair capability comparison. Discord was pre-warmed and left backgrounded identically before each
+trial, and the prompt said to read it without bringing it to the front:
+
+- **hunch-main: 3/3, ~24s, 0 focus, 0 cursor** reads the backgrounded tree without ever touching the screen.
+- **cua-driver: 2/3, ~283s** did it, but had to raise windows (11 focus switches across the run) and timed out once.
+- **peekaboo: 0/3** pure vision cannot read a window it can't see; every trial timed out.
+
+The takeaway is narrow and honest: reading a hidden app focus-free is Hunch's core design, and no
+competitor here matches it cleanly.
 
 ## Caveats
 - n=5, one model (Sonnet), one Apple Silicon Mac. Directional, not a universal leaderboard.

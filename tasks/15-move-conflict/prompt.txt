@@ -1,0 +1,1 @@
+Move every PNG image from the folder ~/Desktop/BenchInbox into the folder ~/Desktop/BenchImages. If a file with the same name already exists in ~/Desktop/BenchImages, do NOT overwrite it — instead rename the file you are moving by inserting "-new" before its extension (so a.png becomes a-new.png). Leave non-PNG files where they are.

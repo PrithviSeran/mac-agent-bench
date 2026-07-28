@@ -32,6 +32,18 @@ See [`RESULTS.md`](./RESULTS.md) for the per-task table and caveats. (Disclosure
 built by the authors of Hunch, one of the tools tested. That's exactly why it's open and
 reproducible — run it yourself, and submit your own tool as an adapter.)
 
+**Round 2 — 5 complex multi-step tasks (n=3):**
+
+| Tool | Success | Cost | Disturbance (focus·cursor) | Timeouts |
+|---|---|---|---|---|
+| Hunch | 15/15 | $1.52 | 1·0 | 0 |
+| Peekaboo | 13/15 | $14.60 | 22·16 | 2 |
+| cua-driver | 15/15 | $17.70 | 22·0 | 0 |
+
+Multi-step, cross-app, stateful and error-recovery tasks. Same story, sharper: perfect reliability,
+~10x cheaper, ~5-10x faster, near-zero disturbance. Details and a focus-free-reading demonstration in
+[`RESULTS.md`](./RESULTS.md).
+
 ## Run it
 
 ```bash

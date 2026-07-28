@@ -1,0 +1,1 @@
+For each PDF file in the folder ~/Desktop/BenchDocs, create a reminder in the Reminders list named "BenchList" whose title is exactly that PDF's file name (for example "contract.pdf"). If the "BenchList" list does not exist, create it first. Do NOT create reminders for non-PDF files.

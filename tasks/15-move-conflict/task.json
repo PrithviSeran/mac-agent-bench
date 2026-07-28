@@ -1,0 +1,1 @@
+{ "description": "Error-recovery FS: move PNGs, rename on name collision instead of overwriting", "timeout_s": 500, "layers": ["os"], "requires": [] }

@@ -1,0 +1,1 @@
+{ "description": "Stateful multi-edit: targeted line edits inside an existing note (delete one line, tag three)", "timeout_s": 500, "layers": ["applescript","ax"], "requires": ["Notes signed in"] }

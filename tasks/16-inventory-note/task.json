@@ -1,0 +1,1 @@
+{ "description": "Cross-app: read a folder and write a structured Notes doc grouped by file type", "timeout_s": 500, "layers": ["os","applescript"], "requires": ["Notes signed in"] }

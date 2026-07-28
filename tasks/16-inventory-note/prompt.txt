@@ -1,0 +1,1 @@
+Create a new note in Apple Notes titled "Inventory" that lists the files in the folder ~/Desktop/BenchFiles grouped by file type. Include a header line for each type present (for example "PDF", "PNG", "TXT") followed by the file names of that type. Every file in the folder must appear under the correct type.

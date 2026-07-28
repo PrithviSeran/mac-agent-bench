@@ -1,0 +1,1 @@
+{ "description": "Multi-step transform: read a file, dedupe + alphabetize, put the result on the clipboard", "timeout_s": 500, "layers": ["os"], "requires": [] }

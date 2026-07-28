@@ -1,0 +1,1 @@
+In the existing Apple Note titled "Grocery", make exactly two changes: (1) remove the line that says "soda" completely, and (2) append " [got]" to the end of each dairy line — the dairy lines are milk, cheese, and yogurt. Leave the lines "bread" and "apples" exactly as they are.

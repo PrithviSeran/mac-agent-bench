@@ -1,0 +1,1 @@
+Read the file ~/Desktop/BenchData/list.txt. Remove duplicate lines, sort the remaining lines alphabetically (case-insensitive, ascending), and copy the result to the clipboard, one item per line with no blank lines.
