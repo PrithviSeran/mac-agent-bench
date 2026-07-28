@@ -30,6 +30,20 @@ missing "HunchBench" calendar). Setup failures = the agent never ran; excluded f
 Rhapsody by Queen" but returned an empty artist field, so the artist-contains check failed. The
 correct track was playing; task success was effectively 54/54.
 
+### What each task is
+
+- **01 files-sort** sorts loose files in a folder into Images / Docs / Archives subfolders by type.
+- **02 notes-list** creates an Apple Note with a short grocery list.
+- **03 calendar-event** creates a timed event on a named calendar for tomorrow, 3:00 to 3:30 PM.
+- **04 clipboard-total** reads an invoice file, finds the grand total, and copies just that amount to the clipboard.
+- **05 mail-draft** composes and saves a Mail draft (recipient, subject, body) without sending it.
+- **06 reduce-motion** turns on the Reduce Motion accessibility setting (GUI-only: the pref is TCC-protected, so a `defaults write` is blocked).
+- **09 windows-halves** arranges the TextEdit and Notes windows side by side, left and right halves.
+- **11 spotify-play** plays a specific track ("Bohemian Rhapsody" by Queen) in Spotify.
+- **12 file to note** reads a token from a file and puts it into a new Apple Note.
+- **13 clipboard to reminder** reads the clipboard text and creates a Reminder titled with it.
+- **14 web-heading** opens a web page and copies its main heading to the clipboard.
+
 ## What the numbers say
 
 **Hunch wins every axis, and its disturbance is not just low but structurally zero where it counts.**
@@ -81,6 +95,14 @@ is a few lines of JSON; a task is a prompt plus a deterministic checker.
 The simple suite above isolates *disturbance*; this round adds 5 harder tasks (multi-step, cross-app,
 stateful, error-recovery) to check the same advantages hold when the work is real. Same method, n=3,
 hands-off, under `caffeinate`. Each cell: successes/trials, median wall-seconds, focus.cursor.
+
+**What each task is:**
+
+- **move-conflict** moves every PNG from one folder to another; when a filename already exists at the destination, it renames the incoming file (`a.png` becomes `a-new.png`) instead of overwriting it, and leaves non-PNGs in place. Conditional / error-recovery logic.
+- **inventory-note** reads a folder of mixed files and writes an Apple Note that lists them grouped by type, with a header for each type (PDF / PNG / TXT).
+- **grocery-edit** edits an existing note in place: it deletes one specific line and appends " [got]" to three specific lines, leaving the others untouched. Precise stateful edits.
+- **reminders-per-file** creates one Reminder per PDF in a folder (title is the filename) in a list called "BenchList", creating the list if needed and skipping non-PDF files. Enumerate, filter, act across two apps.
+- **dedup-clipboard** reads a text file, removes duplicate lines, sorts the rest alphabetically, and puts the result on the clipboard. A multi-step read, transform, output pipeline.
 
 | Task | Tier | hunch-main | peekaboo | cua-driver |
 |---|---|---|---|---|
