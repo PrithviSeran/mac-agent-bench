@@ -2,8 +2,8 @@
 
 **Same brain, different hands.** Identical `claude -p` (Claude Sonnet) per task, locked to one MCP
 server (`--strict-mcp-config`, builtins denied except `ToolSearch`); only the hands differ:
-**hunch-main** (main @ 8eed22a, gate auto-approve) vs **cua-driver** (trycua cua-driver 0.12.6, host
-daemon owns TCC) vs **peekaboo** (@steipete/peekaboo 3.9.8). A `lsappinfo`+Quartz monitor counts
+**hunch-main** (main @ 8eed22a, gate auto-approve) vs **[cua-driver](https://github.com/trycua/cua)** (trycua cua-driver 0.12.6, host
+daemon owns TCC) vs **[peekaboo](https://github.com/steipete/Peekaboo)** (@steipete/peekaboo 3.9.8). A `lsappinfo`+Quartz monitor counts
 frontmost-app switches and pointer travel per run (`0·0` = never touched the screen). n=5, hands-off,
 under `caffeinate`. Isolation re-verified (Read/Grep attempts all denied).
 

@@ -25,8 +25,8 @@ Full methodology, the instrument-building gotchas, and the current scorecard are
 | Tool | Success | Cost | Disturbance (focus·cursor) | Timeouts |
 |---|---|---|---|---|
 | Hunch | 53/54 | $6.03 | 14·3 | 0 |
-| Peekaboo | 41/53 | $31.03 | 80·46 | 11 |
-| cua-driver | 31/54 | $37.42 | 97·71 | 20 |
+| [Peekaboo](https://github.com/steipete/Peekaboo) | 41/53 | $31.03 | 80·46 | 11 |
+| [cua-driver](https://github.com/trycua/cua) | 31/54 | $37.42 | 97·71 | 20 |
 
 See [`RESULTS.md`](./RESULTS.md) for the per-task table and caveats. (Disclosure: this harness was
 built by the authors of Hunch, one of the tools tested. That's exactly why it's open and
