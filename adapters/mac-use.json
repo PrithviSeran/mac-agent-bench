@@ -1,0 +1,13 @@
+{
+  "mcp": {
+    "mcpServers": {
+      "mac-use": {
+        "command": "mac-use-mcp",
+        "args": []
+      }
+    }
+  },
+  "allowedTools": [
+    "mcp__mac-use"
+  ]
+}
